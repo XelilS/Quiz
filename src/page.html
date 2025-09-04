@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Prepare -->
+  <section id="get-ready-screen" class="hidden">
+    <h1>Get Ready!</h1>
+    <p id="countdown">5</p>
+  </section>  
+  
+  <!-- Start Screen -->
+  <section id="start-screen">
+    <h1>Welcome to the Quiz!</h1>
+    <input type="text" id="nickname" placeholder="Enter your nickname" />
+    <button id="start-btn">Start Quiz</button>
+    <button id="show-highscores-btn">View High Scores</button>
+    <button id="reset-highscores-btn">Reset High Scores</button>
+  </section>
+  
+  <!-- Quiz Area -->
+  <section id="quiz-area" class="hidden">
+    <div id="question"></div>
+    <div id="timer"></div>
+  </section>
+  
+  <!-- Game Over Screen -->
+  <section id="game-over" class="hidden">
+    <h2>Game Over</h2>
+    <div id="highscore-list"></div>
+    <button id="restart-btn">Restart</button>
+  </section>
+
+  <!-- Script -->
+  <script type="module" src="js/Main.js"></script>
+</body>
+</html>
